@@ -1,21 +1,19 @@
 project:
   type: website
+  output-dir: docs 
 
 website:
-  title: "Week9exe"
+  title: "Qiangqiang Ye"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: fall2025.qmd
+        text: Fall 2025 Courses
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
-
-editor: visual
-
+    theme: sandstone
+    mainfont: arial
+    fontsize: 1.2rem
+    linkcolor: "#0066cc"
