@@ -14,7 +14,7 @@ about:
       href: https://github.com/YeQQgenious
     - text: Resume
       icon: file-text
-      href: resume.pdf
+      href: https://yeqqgenious.github.io/Week9exe/resume.pdf
 resources:
   - resume.pdf
   - myphoto.jpg
